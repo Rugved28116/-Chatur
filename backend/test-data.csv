@@ -1,0 +1,7 @@
+Date,Amount,Vendor,Type,Category
+2023-10-01,1000,Client A,income,Consulting
+2023-10-02,50,Amazon,expense,Office Supplies
+2023-10-02,50,Amazon,expense,Office Supplies
+2023-10-15,500,Google Ads,expense,Marketing
+2023-11-01,2000,Client B,income,Consulting
+2023-11-15,3000,Google Ads,expense,Marketing
